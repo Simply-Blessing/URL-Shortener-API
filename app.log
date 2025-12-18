@@ -1,0 +1,23 @@
+2025-12-18 15:43:28,475 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-18 15:43:28,484 INFO [33mPress CTRL+C to quit[0m
+2025-12-18 15:46:44,209 INFO 127.0.0.1 - - [18/Dec/2025 15:46:44] "[31m[1mPOST /shorten HTTP/1.1[0m" 415 -
+2025-12-18 15:54:44,227 INFO Creating short URL for https://www.youtube.com
+2025-12-18 15:54:44,321 INFO 127.0.0.1 - - [18/Dec/2025 15:54:44] "POST /shorten HTTP/1.1" 200 -
+2025-12-18 15:55:09,612 INFO Creating short URL for https://www.facebook.com
+2025-12-18 15:55:09,729 INFO 127.0.0.1 - - [18/Dec/2025 15:55:09] "POST /shorten HTTP/1.1" 200 -
+2025-12-18 15:55:31,135 INFO Creating short URL for https://www.instagram.com
+2025-12-18 15:55:31,226 INFO 127.0.0.1 - - [18/Dec/2025 15:55:31] "POST /shorten HTTP/1.1" 200 -
+2025-12-18 15:55:48,696 INFO Creating short URL for https://www.x.com
+2025-12-18 15:55:48,831 INFO 127.0.0.1 - - [18/Dec/2025 15:55:48] "POST /shorten HTTP/1.1" 200 -
+2025-12-18 15:56:39,968 INFO Creating short URL for https://www.example.com
+2025-12-18 15:56:40,079 INFO 127.0.0.1 - - [18/Dec/2025 15:56:40] "POST /shorten HTTP/1.1" 200 -
+2025-12-18 15:57:37,797 INFO 127.0.0.1 - - [18/Dec/2025 15:57:37] "GET /shorten/MZaV5o HTTP/1.1" 200 -
+2025-12-18 15:59:50,806 INFO 127.0.0.1 - - [18/Dec/2025 15:59:50] "[31m[1mPUT /shorten/PSU3LG HTTP/1.1[0m" 415 -
+2025-12-18 16:00:25,249 INFO 127.0.0.1 - - [18/Dec/2025 16:00:25] "[31m[1mPUT /shorten/PSU3LG HTTP/1.1[0m" 415 -
+2025-12-18 16:02:31,273 INFO 127.0.0.1 - - [18/Dec/2025 16:02:31] "PUT /shorten/PSU3LG HTTP/1.1" 200 -
+2025-12-18 16:03:44,812 INFO 127.0.0.1 - - [18/Dec/2025 16:03:44] "[35m[1mDELETE /shorten/PSU3LG HTTP/1.1[0m" 204 -
+2025-12-18 16:05:03,920 INFO 127.0.0.1 - - [18/Dec/2025 16:05:03] "[32mGET /0IRNUJ HTTP/1.1[0m" 302 -
+2025-12-18 16:05:23,684 INFO 127.0.0.1 - - [18/Dec/2025 16:05:23] "[32mGET /0IRNUJ HTTP/1.1[0m" 302 -
+2025-12-18 16:05:29,478 INFO 127.0.0.1 - - [18/Dec/2025 16:05:29] "[32mGET /0IRNUJ HTTP/1.1[0m" 302 -
+2025-12-18 16:07:41,179 INFO 127.0.0.1 - - [18/Dec/2025 16:07:41] "GET /shorten/0IRNUJ/stats HTTP/1.1" 200 -
